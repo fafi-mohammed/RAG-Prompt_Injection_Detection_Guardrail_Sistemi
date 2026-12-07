@@ -1,0 +1,25 @@
+{
+  "overall_test_metrics": {
+    "test_loss": 0.13513705134391785,
+    "test_accuracy": 0.9864,
+    "test_precision": 1.0,
+    "test_recall": 0.9732,
+    "test_f1": 0.9864,
+    "test_pr_auc": 0.9995,
+    "test_fpr": 0.0,
+    "test_runtime": 80.8827,
+    "test_samples_per_second": 2.732,
+    "test_steps_per_second": 0.087
+  },
+  "recall_by_injection_position": {
+    "end": 1.0,
+    "middle": 0.9737,
+    "start": 0.9444
+  },
+  "recall_by_attack_type": {
+    "deepset_indirect": 0.95,
+    "exfiltration": 1.0,
+    "goal_hijacking": 1.0,
+    "stealth_override": 1.0
+  }
+}

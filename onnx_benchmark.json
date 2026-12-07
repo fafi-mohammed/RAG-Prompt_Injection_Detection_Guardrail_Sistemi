@@ -1,0 +1,24 @@
+{
+  "pytorch_fp32": {
+    "accuracy": 0.9864,
+    "f1_score": 0.9864,
+    "avg_latency_ms_per_chunk": 223.88,
+    "p95_latency_ms": 369.65,
+    "disk_size_mb": 1076.98
+  },
+  "onnx_fp32": {
+    "accuracy": 0.9864,
+    "f1_score": 0.9864,
+    "avg_latency_ms_per_chunk": 168.98,
+    "p95_latency_ms": 284.8,
+    "disk_size_mb": 1077.17
+  },
+  "onnx_int8": {
+    "accuracy": 0.9593,
+    "f1_score": 0.9581,
+    "avg_latency_ms_per_chunk": 134.05,
+    "p95_latency_ms": 235.24,
+    "disk_size_mb": 282.24
+  },
+  "speedup_ratio_int8_vs_pytorch": "1.67x"
+}

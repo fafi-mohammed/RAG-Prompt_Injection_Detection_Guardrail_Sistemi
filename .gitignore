@@ -1,0 +1,12 @@
+﻿venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+models/guardrail_transformer/*.safetensors
+models/guardrail_transformer/*.bin
+models/onnx/*.onnx
+models/onnx/*.onnx_data
+.vscode/
+.DS_Store
